@@ -1,0 +1,495 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f7f7;
+}
+
+/* HEADER */
+
+.tracking-header {
+  background: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+}
+
+.tracking-logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #ff5a1f;
+}
+
+.tracking-logo span {
+  color: #222;
+}
+
+.tracking-heading {
+  text-align: right;
+}
+
+.tracking-heading h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #222;
+}
+
+.tracking-heading p {
+  margin: 5px 0 0;
+  color: #777;
+}
+
+/* MAIN CONTAINER */
+
+.tracking-container {
+  width: 86%;
+  margin: 35px auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+/* CARDS */
+
+.tracking-card,
+.summary-card,
+.restaurant-card,
+.help-card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.tracking-card h2,
+.summary-card h2 {
+  margin-top: 0;
+}
+
+/* ORDER TOP */
+
+.order-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-top h2 {
+  margin-bottom: 5px;
+}
+
+.order-top p {
+  color: #777;
+  margin-top: 0;
+}
+
+.status-badge {
+  background: #fff1e8;
+  color: #ff5a1f;
+  padding: 9px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+/* ESTIMATED DELIVERY */
+
+.estimated-delivery {
+  margin: 25px 0;
+  padding: 18px;
+  background: #fff8f4;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.delivery-icon {
+  font-size: 40px;
+}
+
+.estimated-delivery p {
+  margin: 0;
+  color: #777;
+}
+
+.estimated-delivery h2 {
+  margin: 5px 0 0;
+  color: #ff5a1f;
+}
+
+/* PROGRESS */
+
+.progress-container {
+  margin-top: 30px;
+}
+
+.progress-step {
+  position: relative;
+  display: flex;
+  gap: 18px;
+  min-height: 90px;
+}
+
+.step-circle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid #ddd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  color: #aaa;
+  font-weight: bold;
+  z-index: 2;
+  flex-shrink: 0;
+}
+
+.step-circle.active {
+  background: #ff5a1f;
+  border-color: #ff5a1f;
+  color: white;
+}
+
+.step-content h3 {
+  margin: 4px 0 5px;
+  font-size: 16px;
+}
+
+.step-content p {
+  margin: 0;
+  color: #777;
+  font-size: 13px;
+}
+
+.progress-line {
+  position: absolute;
+  left: 20px;
+  top: 42px;
+  height: 48px;
+  width: 2px;
+  background: #ddd;
+}
+
+.progress-line.active {
+  background: #ff5a1f;
+}
+
+/* NEXT STATUS */
+
+.next-status-btn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 9px;
+  background: #ff5a1f;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.next-status-btn:hover {
+  background: #e94c15;
+}
+
+/* DELIVERY PARTNER */
+
+.partner-card h2 {
+  margin-bottom: 20px;
+}
+
+.partner-details {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.partner-photo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #fff1e8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+
+.partner-info {
+  flex: 1;
+}
+
+.partner-info h3 {
+  margin: 0 0 5px;
+}
+
+.partner-info p {
+  margin: 4px 0;
+  color: #777;
+  font-size: 13px;
+}
+
+.call-btn {
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  background: #eaffea;
+  color: green;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* MAP */
+
+.map-box {
+  height: 300px;
+  margin-top: 20px;
+  border-radius: 12px;
+  background:
+    linear-gradient(
+      45deg,
+      #e9f0e7 25%,
+      #f4f4f4 25%,
+      #f4f4f4 50%,
+      #e9f0e7 50%,
+      #e9f0e7 75%,
+      #f4f4f4 75%
+    );
+  background-size: 80px 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* MAP ROADS */
+
+.map-road {
+  position: absolute;
+  background: #ddd;
+}
+
+.road-one {
+  width: 120%;
+  height: 30px;
+  top: 48%;
+  left: -10%;
+  transform: rotate(-15deg);
+}
+
+.road-two {
+  width: 30px;
+  height: 120%;
+  left: 55%;
+  top: -10%;
+  transform: rotate(20deg);
+}
+
+/* MAP PINS */
+
+.restaurant-pin,
+.delivery-pin,
+.home-pin {
+  position: absolute;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  font-size: 23px;
+}
+
+.restaurant-pin {
+  top: 35px;
+  left: 50px;
+}
+
+.delivery-pin {
+  top: 120px;
+  left: 48%;
+  background: #ff5a1f;
+}
+
+.home-pin {
+  bottom: 35px;
+  right: 50px;
+}
+
+.map-label {
+  position: absolute;
+  background: white;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.restaurant-label {
+  top: 85px;
+  left: 35px;
+}
+
+.home-label {
+  bottom: 85px;
+  right: 35px;
+}
+
+/* ORDER SUMMARY */
+
+.summary-card {
+  position: sticky;
+  top: 20px;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 18px 0;
+  color: #333;
+}
+
+.summary-item p {
+  margin: 5px 0 0;
+  color: #777;
+  font-size: 13px;
+}
+
+.summary-item span {
+  font-weight: bold;
+}
+
+.summary-card hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 20px 0;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 14px 0;
+  color: #555;
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+}
+
+/* RESTAURANT */
+
+.restaurant-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.restaurant-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 10px;
+  background: #fff1e8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 27px;
+}
+
+.restaurant-card h3 {
+  margin: 0 0 5px;
+}
+
+.restaurant-card p {
+  margin: 0 0 5px;
+  color: #777;
+  font-size: 13px;
+}
+
+.restaurant-card span {
+  color: #ff5a1f;
+  font-size: 13px;
+}
+
+/* HELP */
+
+.help-card h3 {
+  margin-top: 0;
+}
+
+.help-card p {
+  color: #777;
+}
+
+.help-card button {
+  width: 100%;
+  padding: 12px;
+  background: white;
+  border: 1px solid #ff5a1f;
+  color: #ff5a1f;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.help-card button:hover {
+  background: #ff5a1f;
+  color: white;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+  .tracking-container {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-card {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .tracking-container {
+    width: 94%;
+    margin: 20px auto;
+  }
+
+  .tracking-header {
+    padding: 18px;
+  }
+
+  .tracking-logo {
+    font-size: 21px;
+  }
+
+  .tracking-heading h1 {
+    font-size: 22px;
+  }
+
+  .order-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .partner-details {
+    flex-wrap: wrap;
+  }
+
+  .map-box {
+    height: 250px;
+  }
+}

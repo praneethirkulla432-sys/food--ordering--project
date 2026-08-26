@@ -1,0 +1,323 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f7f7;
+}
+
+/* Header */
+
+.cart-header {
+  background: white;
+  padding: 20px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #ff5a1f;
+}
+
+.logo span {
+  color: #222;
+}
+
+.cart-title {
+  text-align: right;
+}
+
+.cart-title h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #222;
+}
+
+.cart-title p {
+  margin: 5px 0 0;
+  color: #777;
+}
+
+/* Main */
+
+.cart-container {
+  width: 86%;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+/* Cart Items */
+
+.cart-items-section {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* Food Image */
+
+.food-image {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Details */
+
+.food-details {
+  flex: 1;
+}
+
+.food-details h2 {
+  margin: 0 0 8px;
+  font-size: 19px;
+  color: #222;
+}
+
+.restaurant {
+  color: #777;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: bold;
+  color: #ff5a1f;
+}
+
+/* Quantity */
+
+.quantity-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.quantity-section span {
+  font-weight: bold;
+  min-width: 20px;
+  text-align: center;
+}
+
+.quantity-btn {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 7px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.quantity-btn:hover {
+  background: #ff5a1f;
+  color: white;
+}
+
+/* Item Total */
+
+.item-total {
+  width: 80px;
+  text-align: right;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+/* Delete */
+
+.delete-btn {
+  border: none;
+  background: #fff0ed;
+  padding: 9px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.delete-btn:hover {
+  background: #ffdddd;
+}
+
+/* Continue */
+
+.continue-btn {
+  margin-top: 25px;
+  border: none;
+  background: none;
+  color: #ff5a1f;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Order Summary */
+
+.order-summary {
+  background: white;
+  padding: 28px;
+  border-radius: 15px;
+  height: fit-content;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.order-summary h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-size: 22px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  color: #555;
+}
+
+.order-summary hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 20px 0;
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+/* Coupon */
+
+.coupon-section {
+  display: flex;
+  margin-top: 25px;
+}
+
+.coupon-section input {
+  width: 70%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+}
+
+.coupon-section button {
+  width: 30%;
+  border: none;
+  background: #222;
+  color: white;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+}
+
+/* Checkout */
+
+.checkout-btn {
+  width: 100%;
+  padding: 15px;
+  margin-top: 25px;
+  background: #ff5a1f;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.checkout-btn:hover {
+  background: #e94c15;
+}
+
+.secure-payment {
+  text-align: center;
+  color: #777;
+  font-size: 13px;
+  margin-bottom: 0;
+}
+
+/* Empty Cart */
+
+.empty-cart {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.empty-icon {
+  font-size: 65px;
+  margin-bottom: 15px;
+}
+
+.empty-cart h2 {
+  margin-bottom: 8px;
+}
+
+.empty-cart p {
+  color: #777;
+}
+
+.browse-btn {
+  margin-top: 20px;
+  padding: 13px 25px;
+  border: none;
+  background: #ff5a1f;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .cart-container {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-header {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 650px) {
+  .cart-item {
+    flex-wrap: wrap;
+  }
+
+  .food-image {
+    width: 90px;
+    height: 90px;
+  }
+
+  .food-details {
+    min-width: 60%;
+  }
+
+  .item-total {
+    margin-left: auto;
+  }
+
+  .cart-container {
+    width: 94%;
+    margin: 20px auto;
+  }
+}

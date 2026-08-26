@@ -1,0 +1,310 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f7f7;
+}
+
+/* HEADER */
+
+.checkout-header {
+  background: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+}
+
+.checkout-logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #ff5a1f;
+}
+
+.checkout-logo span {
+  color: #222;
+}
+
+.checkout-heading {
+  text-align: right;
+}
+
+.checkout-heading h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.checkout-heading p {
+  margin: 5px 0 0;
+  color: #777;
+}
+
+/* MAIN */
+
+.checkout-container {
+  width: 86%;
+  margin: 35px auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+/* CARDS */
+
+.checkout-card,
+.order-summary,
+.delivery-card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.checkout-card h2,
+.order-summary h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+/* INPUT */
+
+.input-group {
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: bold;
+  font-size: 14px;
+  color: #444;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  border-color: #ff5a1f;
+}
+
+.input-group textarea {
+  height: 90px;
+  resize: none;
+}
+
+/* TWO INPUTS */
+
+.two-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+/* PAYMENT */
+
+.payment-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.payment-option:hover {
+  border-color: #ff5a1f;
+}
+
+.payment-option.selected {
+  border: 2px solid #ff5a1f;
+  background: #fff7f3;
+}
+
+.payment-option input {
+  accent-color: #ff5a1f;
+}
+
+.payment-option span {
+  font-size: 25px;
+}
+
+.payment-option strong {
+  color: #222;
+}
+
+.payment-option p {
+  margin: 4px 0 0;
+  color: #777;
+  font-size: 13px;
+}
+
+/* CARD DETAILS */
+
+.card-details {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+/* DELIVERY INSTRUCTIONS */
+
+.instructions {
+  width: 100%;
+  height: 100px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  resize: none;
+  font-size: 14px;
+  outline: none;
+}
+
+.instructions:focus {
+  border-color: #ff5a1f;
+}
+
+/* ORDER SUMMARY */
+
+.order-summary {
+  position: sticky;
+  top: 20px;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 15px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.summary-item strong {
+  color: #222;
+}
+
+.order-summary hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 20px 0;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  color: #555;
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 21px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* PLACE ORDER */
+
+.place-order-btn {
+  width: 100%;
+  padding: 15px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 10px;
+  background: #ff5a1f;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.place-order-btn:hover {
+  background: #e94c15;
+}
+
+.secure-text {
+  text-align: center;
+  color: #777;
+  font-size: 13px;
+  margin-bottom: 0;
+}
+
+/* DELIVERY */
+
+.delivery-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.delivery-icon {
+  font-size: 35px;
+}
+
+.delivery-card h3 {
+  margin: 0;
+}
+
+.delivery-card p {
+  margin: 5px 0 0;
+  color: #777;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .checkout-container {
+    grid-template-columns: 1fr;
+  }
+
+  .order-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .checkout-container {
+    width: 94%;
+    margin: 20px auto;
+  }
+
+  .checkout-header {
+    padding: 18px;
+  }
+
+  .checkout-logo {
+    font-size: 21px;
+  }
+
+  .checkout-heading h1 {
+    font-size: 22px;
+  }
+
+  .two-inputs {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

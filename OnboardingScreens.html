@@ -1,0 +1,132 @@
+import React, { useState } from "react";
+import {
+  FaArrowRight,
+  FaMapMarkerAlt,
+  FaMotorcycle,
+  FaUtensils,
+} from "react-icons/fa";
+
+const onboardingData = [
+  {
+    id: 1,
+    icon: <FaUtensils />,
+    title: "Discover Delicious Food",
+    description:
+      "Explore hundreds of restaurants and discover delicious meals near you.",
+    image:
+      "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900",
+  },
+  {
+    id: 2,
+    icon: <FaMapMarkerAlt />,
+    title: "Choose Your Favourite",
+    description:
+      "Browse menus, check ratings and choose your favourite food with ease.",
+    image:
+      "https://images.unsplash.com/photo-1547592180-85f173990554?w=900",
+  },
+  {
+    id: 3,
+    icon: <FaMotorcycle />,
+    title: "Fast Delivery",
+    description:
+      "Place your order and track your food until it reaches your doorstep.",
+    image:
+      "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=900",
+  },
+];
+
+function Onboarding({ onComplete }) {
+  const [currentSlide, setCurrentSlide] = useState(0);
+
+  const current = onboardingData[currentSlide];
+
+  const nextSlide = () => {
+    if (currentSlide < onboardingData.length - 1) {
+      setCurrentSlide(currentSlide + 1);
+    } else {
+      onComplete();
+    }
+  };
+
+  const skipOnboarding = () => {
+    onComplete();
+  };
+
+  return (
+    <div className="onboarding">
+
+      {/* TOP */}
+
+      <div className="onboarding-top">
+        <div className="onboarding-logo">
+          🍕 <span>Foodie</span>
+        </div>
+
+        <button
+          className="skip-btn"
+          onClick={skipOnboarding}
+        >
+          Skip
+        </button>
+      </div>
+
+      {/* IMAGE */}
+
+      <div className="onboarding-image-container">
+
+        <img
+          src={current.image}
+          alt={current.title}
+          className="onboarding-image"
+        />
+
+        <div className="onboarding-image-overlay"></div>
+
+        <div className="onboarding-icon">
+          {current.icon}
+        </div>
+
+      </div>
+
+      {/* CONTENT */}
+
+      <div className="onboarding-content">
+
+        <div className="onboarding-dots">
+          {onboardingData.map((_, index) => (
+            <span
+              key={index}
+              className={
+                index === currentSlide
+                  ? "dot active-dot"
+                  : "dot"
+              }
+            ></span>
+          ))}
+        </div>
+
+        <h1>{current.title}</h1>
+
+        <p>{current.description}</p>
+
+        {/* BUTTON */}
+
+        <button
+          className="onboarding-next"
+          onClick={nextSlide}
+        >
+          {currentSlide === onboardingData.length - 1
+            ? "Get Started"
+            : "Next"}
+
+          <FaArrowRight />
+        </button>
+
+      </div>
+
+    </div>
+  );
+}
+
+export default Onboarding;
